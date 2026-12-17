@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:04:39.656Z",
+  "generatedAt": "2026-12-17T14:12:51.377Z",
   "services": [
     {
       "name": "de.NBI Cloud",
@@ -14,7 +14,7 @@
     {
       "name": "4BioLogin",
       "url": "https://status.gwdg.de/",
-      "status": "status-up"
+      "status": "status-incident"
     },
     {
       "name": "NFDI Login",
